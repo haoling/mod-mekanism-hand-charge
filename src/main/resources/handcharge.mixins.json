@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.haoling.handcharge.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChargeDistributionUnitMixin",
+    "ModuleDataBuilderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
