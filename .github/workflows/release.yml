@@ -29,4 +29,4 @@ jobs:
           TAG: ${{ github.event.inputs.tag || github.ref_name }}
         run: |
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --generate-notes
-          gh release upload "$TAG" build/libs/qiohelper-*.jar --clobber
+          gh release upload "$TAG" build/libs/handcharge-*.jar --clobber
